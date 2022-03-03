@@ -2,3 +2,8 @@ I am not completely sure on a project yet, but I know that I would like to utili
 
 This kind of already exists within the Google Maps application itself, but I want to create a personalized experience specifically for RPI students that would help them acclimate themselves to the area if they have not had the chance to. It could also include information specific to students such as if a location offers student discounts. An app like this would likely require web technologies like JavaScript, I will have to look more into what specific framework would be best.
 
+# Weekly  Blog Posts
+
+## Week of 2/28
+
+Our team has decided to use React for our team project RoomMate. We discovered that React has some libraries that will meet our needs very well, and it is also a technology that we are all interested in gaining more experience with. We are currently deciding on what to use for a database, but I believe that SQLite will mesh very well with this application. 
