@@ -7,3 +7,7 @@ This kind of already exists within the Google Maps application itself, but I wan
 ## Week of 2/28
 
 Our team has decided to use React for our team project RoomMate. We discovered that React has some libraries that will meet our needs very well, and it is also a technology that we are all interested in gaining more experience with. We are currently deciding on what to use for a database, but I believe that SQLite will mesh very well with this application. 
+
+## Week of 3/14
+
+The team has been progressing on initial setup, finalizing items such as repository setup and task delegation. As of 3/18, we have established a code of conduct, contribution guidelines, licensing, and initial wireframes. We are still finalizing the roles that each member will play, such as front end or back end developers. 
