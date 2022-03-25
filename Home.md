@@ -11,3 +11,7 @@ Our team has decided to use React for our team project RoomMate. We discovered t
 ## Week of 3/14
 
 The team has been progressing on initial setup, finalizing items such as repository setup and task delegation. As of 3/18, we have established a code of conduct, contribution guidelines, licensing, and initial wireframes. We are still finalizing the roles that each member will play, such as front end or back end developers. 
+
+## Week of 3/21
+
+The team has finalized task delegation and role assignment for the project. The main required wireframes for a minimum viable product have been completed. I will begin to work on the functionality of the drag and drop canvas using the React DnD library. We have begun to talk about database layout, including what needs to be stored and how information connects within the database (what tables will we need, how should they be linked, etc.)
