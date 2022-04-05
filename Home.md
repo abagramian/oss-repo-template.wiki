@@ -15,3 +15,11 @@ The team has been progressing on initial setup, finalizing items such as reposit
 ## Week of 3/21
 
 The team has finalized task delegation and role assignment for the project. The main required wireframes for a minimum viable product have been completed. I will begin to work on the functionality of the drag and drop canvas using the React DnD library. We have begun to talk about database layout, including what needs to be stored and how information connects within the database (what tables will we need, how should they be linked, etc.)
+
+## Week of 3/28
+
+**Consider different aspects of the cases ... Maybe what other members of the community might think about the actions? Were the actions justified? Do they ultimately help or hurt? What are the unintended consequences. There are no real right or wrong answers.**
+
+Faker.js and Color.js
+
+The actions of the developer responsible for the faker.js and color.js were unjustified considering the purpose of open source software and the licensing he chose. There was no reason for him to expect any sort of compensation for his work, so it was unreasonable for him to sabatoge the libraries like he did. As annoying as the situation is, something good that comes out of it is learning to use better security practices when using open source libraries in software. It would be nice if we could fully trust the intentions of random developers, but unfortunately this situation shows that you should always proceed with caution.
