@@ -23,3 +23,7 @@ The team has finalized task delegation and role assignment for the project. The 
 Faker.js and Color.js
 
 The actions of the developer responsible for the faker.js and color.js were unjustified considering the purpose of open source software and the licensing he chose. There was no reason for him to expect any sort of compensation for his work, so it was unreasonable for him to sabatoge the libraries like he did. As annoying as the situation is, something good that comes out of it is learning to use better security practices when using open source libraries in software. It would be nice if we could fully trust the intentions of random developers, but unfortunately this situation shows that you should always proceed with caution.
+
+## Week of 4/11
+
+I have run into some roadblocks in implementing the canvas, and my inexperience with React/JavaScript in general is hurting progress. Specifically, I am struggling to figure out how to enforce canvas borders so that users are not able to drag items "outside" of a room. I am also unsure if we will be able to reach our milestone of saving canvas layouts to user accounts, and instead we may opt for a model where we save changes to local storage and offer users an option to export their layouts to pdf. We do have a basic database design planned, but it is unlikely that we will be able to implement a database connection given the time we have left.
