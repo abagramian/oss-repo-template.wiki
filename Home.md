@@ -27,3 +27,6 @@ The actions of the developer responsible for the faker.js and color.js were unju
 ## Week of 4/11
 
 I have run into some roadblocks in implementing the canvas, and my inexperience with React/JavaScript in general is hurting progress. Specifically, I am struggling to figure out how to enforce canvas borders so that users are not able to drag items "outside" of a room. I am also unsure if we will be able to reach our milestone of saving canvas layouts to user accounts, and instead we may opt for a model where we save changes to local storage and offer users an option to export their layouts to pdf. We do have a basic database design planned, but it is unlikely that we will be able to implement a database connection given the time we have left.
+
+
+## Please refer to https://github.com/abagramian/RoomMate/tree/Canvas/CanvasTesting#readme for project progress/learning path documentation
